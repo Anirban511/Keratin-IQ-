@@ -1,0 +1,28 @@
+# render-supabase.yaml — Render API only (database on Supabase)
+#
+# Use this blueprint when you host Postgres on Supabase instead of Render.
+# On Render: New → Blueprint → select this file as the blueprint path, OR
+# rename/copy to render.yaml before connecting the repo.
+#
+# After deploy, set DATABASE_URL in the Render dashboard to your Supabase
+# connection string (Settings → Database → URI, use "Direct connection").
+
+services:
+  - type: web
+    name: keratiniq-api
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: USE_REAL_MODEL
+        value: "false"
+      - key: USE_STRUCTURAL
+        value: "false"
+      - key: CORS_ORIGINS
+        sync: false
+      - key: DATABASE_URL
+        sync: false

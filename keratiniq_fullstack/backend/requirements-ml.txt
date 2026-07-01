@@ -1,0 +1,12 @@
+# Heavy ML deps — ONLY needed when USE_REAL_MODEL=true.
+# Keep these separate so stub-mode deploys stay small and fast.
+# Install with: pip install -r requirements-ml.txt
+torch>=2.0.0
+torchvision>=0.15.0
+timm>=0.9.0
+opencv-python-headless>=4.8.0
+scikit-learn>=1.3.0
+xgboost>=2.0.0
+numpy>=1.24.0
+Pillow>=10.0.0
+joblib>=1.3.0

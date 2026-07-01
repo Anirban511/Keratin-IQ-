@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --brand: #1A4D7A; --brand-light: #2E7D7D; }
+
+body {
+  background: #f7f9fb;
+  color: #1f2933;
+  -webkit-font-smoothing: antialiased;
+}

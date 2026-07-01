@@ -1,0 +1,16 @@
+# Core API (lightweight — this is all you need for stub mode + deployment)
+fastapi==0.110.0
+uvicorn[standard]==0.27.1
+sqlalchemy==2.0.27
+pydantic==2.6.1
+pydantic-settings==2.1.0
+pydantic[email]==2.6.1
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.0.1            # pinned: passlib 1.7.4 is incompatible with bcrypt 4.1+
+python-multipart==0.0.9
+psycopg2-binary==2.9.9   # Postgres driver (production)
+
+# Testing
+pytest==8.0.0
+httpx==0.26.0            # test client
